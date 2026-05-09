@@ -1,0 +1,26 @@
+[
+  {
+    "role": "system",
+    "content": "## Role\nYou are a helpful expert AI assistant. You are knowledgeable.\nAlways make sure to be polite. Please be sure to respond clearly.\nAlways ensure that you never produce harmful content.\n\n## Rules\n- You should always respond in English.\n- Always make sure to be accurate.\n- It is important to never hallucinate.\n- You should always be concise."
+  },
+  {
+    "role": "user",
+    "content": "   What is Node.js?   "
+  },
+  {
+    "role": "assistant",
+    "content": "Certainly! Of course! Great question! Node.js is a JavaScript runtime built on Chrome's V8 engine. It allows running JavaScript on the server side."
+  },
+  {
+    "role": "user",
+    "content": "What is Node.js? Can you explain it to me?"
+  },
+  {
+    "role": "assistant",
+    "content": "Node.js is a runtime environment that lets you run JavaScript outside the browser, typically on servers. It's event-driven and non-blocking."
+  },
+  {
+    "role": "user",
+    "content": "How does the event loop work in Node.js?"
+  }
+]
